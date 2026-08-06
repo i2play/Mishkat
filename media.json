@@ -19,44 +19,51 @@
     {
       "id": "sudais",
       "name": "Abdulrahman Al-Sudais",
-      "arabicName": "ترجمة معاني القرآن باللغة الأوردية - القارئ عبدالرحمن السديس و سعود الشريم",
-      "url": "https://backup.qurango.net/radio/translation_quran_urdu_sds_shur",
-      "source": "mp3quran.net"
-    },
-    {
-      "id": "tafsir",
-      "name": "Tafsir",
-      "arabicName": "تفسير القرآن الكريم - الخلاصة من تفسير الطبري",
-      "url": "https://backup.qurango.net/radio/tabri",
-      "source": "mp3quran.net"
-    },
-    {
-      "id": "ghamdi",
-      "name": "Saad Al-Ghamdi",
-      "arabicName": "سعد الغامدي",
-      "url": "https://backup.qurango.net/radio/saad_alghamdi",
-      "source": "mp3quran.net"
-    },
-    {
-      "id": "shatri",
-      "name": "Abu Bakr Al-Shatri",
-      "arabicName": "شيخ أبو بكر الشاطري",
-      "url": "https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri",
-      "source": "mp3quran.net"
-    },
-    {
-      "id": "huthaify",
-      "name": "Ali Al-Huthaify",
-      "arabicName": "علي الحذيفي",
-      "url": "https://backup.qurango.net/radio/ali_alhuthaifi",
-      "source": "mp3quran.net"
+      "arabicName": "عبدالرحمن السديس",
+      "url": "https://qurango.net/radio/abdulrahman_alsudaes",
+      "source": "qurango.net"
     },
     {
       "id": "muaiqly",
       "name": "Maher Al-Muaiqly",
       "arabicName": "ماهر المعيقلي",
-      "url": "https://backup.qurango.net/radio/maher",
-      "source": "mp3quran.net"
+      "url": "https://qurango.net/radio/maher",
+      "source": "qurango.net"
+    },
+    {
+      "id": "ghamdi",
+      "name": "Saad Al-Ghamdi",
+      "arabicName": "سعد الغامدي",
+      "url": "https://qurango.net/radio/saad_alghamdi",
+      "source": "qurango.net"
+    },
+    {
+      "id": "shatri",
+      "name": "Abu Bakr Al-Shatri",
+      "arabicName": "أبو بكر الشاطري",
+      "url": "https://qurango.net/radio/shaik_abu_bakr_al_shatri",
+      "source": "qurango.net"
+    },
+    {
+      "id": "huthaify",
+      "name": "Ali Al-Huthaify",
+      "arabicName": "علي الحذيفي",
+      "url": "https://qurango.net/radio/ali_alhuthaifi",
+      "source": "qurango.net"
+    },
+    {
+      "id": "hussary",
+      "name": "Mahmoud Khalil Al-Hussary",
+      "arabicName": "محمود خليل الحصري",
+      "url": "https://qurango.net/radio/mahmoud_khalil_alhussary",
+      "source": "qurango.net"
+    },
+    {
+      "id": "tafsir",
+      "name": "Tafsir",
+      "arabicName": "تفسير القرآن الكريم",
+      "url": "https://qurango.net/radio/tabri",
+      "source": "qurango.net"
     }
   ]
 }
