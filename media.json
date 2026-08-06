@@ -1,0 +1,62 @@
+{
+  "tv": [
+    {
+      "id": "makkah",
+      "name": "Makkah Live",
+      "arabicName": "قناة القرآن الكريم",
+      "url": "https://win.holol.com/live/quran/index.m3u8",
+      "source": "Saudi Ministry of Islamic Affairs"
+    },
+    {
+      "id": "madinah",
+      "name": "Madinah Live",
+      "arabicName": "قناة السنة النبوية",
+      "url": "https://win.holol.com/live/sunnah/index.m3u8",
+      "source": "Saudi Ministry of Islamic Affairs"
+    }
+  ],
+  "radio": [
+    {
+      "id": "sudais",
+      "name": "Abdulrahman Al-Sudais",
+      "arabicName": "ترجمة معاني القرآن باللغة الأوردية - القارئ عبدالرحمن السديس و سعود الشريم",
+      "url": "https://backup.qurango.net/radio/translation_quran_urdu_sds_shur",
+      "source": "mp3quran.net"
+    },
+    {
+      "id": "tafsir",
+      "name": "Tafsir",
+      "arabicName": "تفسير القرآن الكريم - الخلاصة من تفسير الطبري",
+      "url": "https://backup.qurango.net/radio/tabri",
+      "source": "mp3quran.net"
+    },
+    {
+      "id": "ghamdi",
+      "name": "Saad Al-Ghamdi",
+      "arabicName": "سعد الغامدي",
+      "url": "https://backup.qurango.net/radio/saad_alghamdi",
+      "source": "mp3quran.net"
+    },
+    {
+      "id": "shatri",
+      "name": "Abu Bakr Al-Shatri",
+      "arabicName": "شيخ أبو بكر الشاطري",
+      "url": "https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri",
+      "source": "mp3quran.net"
+    },
+    {
+      "id": "huthaify",
+      "name": "Ali Al-Huthaify",
+      "arabicName": "علي الحذيفي",
+      "url": "https://backup.qurango.net/radio/ali_alhuthaifi",
+      "source": "mp3quran.net"
+    },
+    {
+      "id": "muaiqly",
+      "name": "Maher Al-Muaiqly",
+      "arabicName": "ماهر المعيقلي",
+      "url": "https://backup.qurango.net/radio/maher",
+      "source": "mp3quran.net"
+    }
+  ]
+}
