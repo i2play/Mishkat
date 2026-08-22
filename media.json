@@ -4,15 +4,17 @@
       "id": "makkah",
       "name": "Makkah Live",
       "arabicName": "قناة القرآن الكريم",
-      "url": "https://win.holol.com/live/quran/index.m3u8",
-      "source": "Saudi Ministry of Islamic Affairs"
+      "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+      "source": "Saudi Ministry of Islamic Affairs",
+      "art": "media/makkah.jpg"
     },
     {
       "id": "madinah",
       "name": "Madinah Live",
       "arabicName": "قناة السنة النبوية",
-      "url": "https://win.holol.com/live/sunnah/index.m3u8",
-      "source": "Saudi Ministry of Islamic Affairs"
+      "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+      "source": "Saudi Ministry of Islamic Affairs",
+      "art": "media/madinah.jpg"
     }
   ],
   "radio": [
